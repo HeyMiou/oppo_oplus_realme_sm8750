@@ -1,13 +1,12 @@
 # PJZ110 Kernel by HeyMiou
 
-一加 13（PJZ110）自定义内核，基于 6.6.118 GKI 源码，适用于 ColorOS 16.0.10.501。
+一加 13（PJZ110）自定义内核，基于 6.6.118 GKI 源码
 
 ## 功能
 - Droidspaces 完整配置（macvlan / IPv6 NAT / UFW / NixOS），Requirements 检查全过
 - BBR（加入不设默认）、ipset 全套、WireGuard、USB 网卡驱动、Docker 网络（veth / bridge / overlay）
 - 无内置 KernelSU，root 使用原版 KernelSU LKM
 - NoMount 作为 metamodule 安装，已实机验证
-- 内核后缀与原厂一致：`6.6.118-android15-8-g93e223c276e7-abogki500782043-4k`
 
 ## 构建
 GitHub Actions 手动触发 `PJZ110-6.6.118-HeyMiou` workflow，全部默认选项即为正式版配置，产物为 `PJZ110-6.6.118-HeyMiou.zip`。
