@@ -1,6 +1,6 @@
 # KiritoCore
 
-Starburst kernel for OnePlus 13 (PJZ110) by HeyMiou.
+Starburst kernel for OnePlus 13 (PJZ110) by SeishunComplex.
 
 一加 13（PJZ110）自定义内核，基于 6.6.118 GKI 源码，适用于 ColorOS 16.0.10.501。
 
@@ -12,7 +12,7 @@ Starburst kernel for OnePlus 13 (PJZ110) by HeyMiou.
 - 内核名 Starburst，后缀 `6.6.118-Starburst`
 
 ## 构建
-GitHub Actions 手动触发 `KiritoCore` workflow，全部默认选项即为正式版配置，产物为 `PJZ110-Starburst-HeyMiou.zip`。
+GitHub Actions 手动触发 `KiritoCore` workflow，全部默认选项即为正式版配置，产物为 `PJZ110-Starburst-SeishunComplex.zip`。
 
 ## 刷机
 备份 boot + init_boot → KernelSU 管理器 LKM 安装（不重启）→ KernelFlasher 刷 zip（不解压）→ 重启验证。
